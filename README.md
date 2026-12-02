@@ -19,6 +19,6 @@ en tu repositorio de GitHub (`taller-java`, rama `main`).
 
 Los tags van sin prefijo: `m02`, `m03`, …, `m09` y `m10-final`.
 
-## Versión m00
+## Versión m01
 
-Esta es la versión m00 en la que subimos nuestro primer commit
+Esta es la versión m01 en la que subimos nuestro segundo commit junto nuestros segundo tag
